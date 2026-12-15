@@ -25,3 +25,4 @@ Okta sign-on policies were configured to require MFA for users during authentica
 
 * Verified successful SAML 2.0 assertion responses and user attribute mapping during live SSO login tests
 * Confirmed MFA prompts triggered on sign-in and verified audit events in Okta System Logs
+
