@@ -24,3 +24,6 @@ An Active Directory domain (corp.local) was deployed on Windows Server 2022 with
 
 * Verified active Group Policy enforcement (gpupdate /force) for password complexity and lockout rules
 * Confirmed offboarded accounts were disabled, removed from active groups, and blocked from domain sign-in
+
+* <img width="1036" height="822" alt="image" src="https://github.com/user-attachments/assets/b4c157db-8a90-4532-b1e9-95572700b726" />
+
